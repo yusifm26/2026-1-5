@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\Desktop\\Ev2026Tap14\\SonTapDek30\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A1127B2-7A9C-466B-B06C-55588F99FEDC}|SonTapDek30\\SonTapDek30.csproj|c:\\users\\lenovo\\desktop\\ev2026tap14\\sontapdek30\\sontapdek30\\controllers\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A1127B2-7A9C-466B-B06C-55588F99FEDC}|SonTapDek30\\SonTapDek30.csproj|solutionrelative:sontapdek30\\controllers\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A1127B2-7A9C-466B-B06C-55588F99FEDC}|SonTapDek30\\SonTapDek30.csproj|c:\\users\\lenovo\\desktop\\ev2026tap14\\sontapdek30\\sontapdek30\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A1127B2-7A9C-466B-B06C-55588F99FEDC}|SonTapDek30\\SonTapDek30.csproj|solutionrelative:sontapdek30\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A1127B2-7A9C-466B-B06C-55588F99FEDC}|SonTapDek30\\SonTapDek30.csproj|c:\\users\\lenovo\\desktop\\ev2026tap14\\sontapdek30\\sontapdek30\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A1127B2-7A9C-466B-B06C-55588F99FEDC}|SonTapDek30\\SonTapDek30.csproj|solutionrelative:sontapdek30\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A1127B2-7A9C-466B-B06C-55588F99FEDC}|SonTapDek30\\SonTapDek30.csproj|c:\\users\\lenovo\\desktop\\ev2026tap14\\sontapdek30\\sontapdek30\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A1127B2-7A9C-466B-B06C-55588F99FEDC}|SonTapDek30\\SonTapDek30.csproj|solutionrelative:sontapdek30\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A1127B2-7A9C-466B-B06C-55588F99FEDC}|SonTapDek30\\SonTapDek30.csproj|c:\\users\\lenovo\\desktop\\ev2026tap14\\sontapdek30\\sontapdek30\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A1127B2-7A9C-466B-B06C-55588F99FEDC}|SonTapDek30\\SonTapDek30.csproj|solutionrelative:sontapdek30\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A1127B2-7A9C-466B-B06C-55588F99FEDC}|SonTapDek30\\SonTapDek30.csproj|c:\\users\\lenovo\\desktop\\ev2026tap14\\sontapdek30\\sontapdek30\\services\\teacherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A1127B2-7A9C-466B-B06C-55588F99FEDC}|SonTapDek30\\SonTapDek30.csproj|solutionrelative:sontapdek30\\services\\teacherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A1127B2-7A9C-466B-B06C-55588F99FEDC}|SonTapDek30\\SonTapDek30.csproj|c:\\users\\lenovo\\desktop\\ev2026tap14\\sontapdek30\\sontapdek30\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A1127B2-7A9C-466B-B06C-55588F99FEDC}|SonTapDek30\\SonTapDek30.csproj|solutionrelative:sontapdek30\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A1127B2-7A9C-466B-B06C-55588F99FEDC}|SonTapDek30\\SonTapDek30.csproj|c:\\users\\lenovo\\desktop\\ev2026tap14\\sontapdek30\\sontapdek30\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A1127B2-7A9C-466B-B06C-55588F99FEDC}|SonTapDek30\\SonTapDek30.csproj|solutionrelative:sontapdek30\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A1127B2-7A9C-466B-B06C-55588F99FEDC}|SonTapDek30\\SonTapDek30.csproj|c:\\users\\lenovo\\desktop\\ev2026tap14\\sontapdek30\\sontapdek30\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A1127B2-7A9C-466B-B06C-55588F99FEDC}|SonTapDek30\\SonTapDek30.csproj|solutionrelative:sontapdek30\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A1127B2-7A9C-466B-B06C-55588F99FEDC}|SonTapDek30\\SonTapDek30.csproj|c:\\users\\lenovo\\desktop\\ev2026tap14\\sontapdek30\\sontapdek30\\models\\employe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A1127B2-7A9C-466B-B06C-55588F99FEDC}|SonTapDek30\\SonTapDek30.csproj|solutionrelative:sontapdek30\\models\\employe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TeacherController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\Ev2026Tap14\\SonTapDek30\\SonTapDek30\\Controllers\\TeacherController.cs",
+              "RelativeDocumentMoniker": "SonTapDek30\\Controllers\\TeacherController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\Ev2026Tap14\\SonTapDek30\\SonTapDek30\\Controllers\\TeacherController.cs",
+              "RelativeToolTip": "SonTapDek30\\Controllers\\TeacherController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T22:21:33.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\Ev2026Tap14\\SonTapDek30\\SonTapDek30\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "SonTapDek30\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\Ev2026Tap14\\SonTapDek30\\SonTapDek30\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "SonTapDek30\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T22:21:20.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\Ev2026Tap14\\SonTapDek30\\SonTapDek30\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "SonTapDek30\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\Ev2026Tap14\\SonTapDek30\\SonTapDek30\\Controllers\\BookController.cs",
+              "RelativeToolTip": "SonTapDek30\\Controllers\\BookController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T22:21:01.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TeacherService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\Ev2026Tap14\\SonTapDek30\\SonTapDek30\\Services\\TeacherService.cs",
+              "RelativeDocumentMoniker": "SonTapDek30\\Services\\TeacherService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\Ev2026Tap14\\SonTapDek30\\SonTapDek30\\Services\\TeacherService.cs",
+              "RelativeToolTip": "SonTapDek30\\Services\\TeacherService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T22:09:59.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\Ev2026Tap14\\SonTapDek30\\SonTapDek30\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "SonTapDek30\\Services\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\Ev2026Tap14\\SonTapDek30\\SonTapDek30\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "SonTapDek30\\Services\\EmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T22:04:36.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "teacher.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\Ev2026Tap14\\SonTapDek30\\SonTapDek30\\Models\\teacher.cs",
+              "RelativeDocumentMoniker": "SonTapDek30\\Models\\teacher.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\Ev2026Tap14\\SonTapDek30\\SonTapDek30\\Models\\teacher.cs",
+              "RelativeToolTip": "SonTapDek30\\Models\\teacher.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T21:29:18.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\Ev2026Tap14\\SonTapDek30\\SonTapDek30\\Services\\BookService.cs",
+              "RelativeDocumentMoniker": "SonTapDek30\\Services\\BookService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\Ev2026Tap14\\SonTapDek30\\SonTapDek30\\Services\\BookService.cs",
+              "RelativeToolTip": "SonTapDek30\\Services\\BookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T21:30:23.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Employe.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\Ev2026Tap14\\SonTapDek30\\SonTapDek30\\Models\\Employe.cs",
+              "RelativeDocumentMoniker": "SonTapDek30\\Models\\Employe.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\Ev2026Tap14\\SonTapDek30\\SonTapDek30\\Models\\Employe.cs",
+              "RelativeToolTip": "SonTapDek30\\Models\\Employe.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T21:27:12.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\Ev2026Tap14\\SonTapDek30\\SonTapDek30\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "SonTapDek30\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\Ev2026Tap14\\SonTapDek30\\SonTapDek30\\Models\\Book.cs",
+              "RelativeToolTip": "SonTapDek30\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T21:26:12.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\Ev2026Tap14\\SonTapDek30\\SonTapDek30\\Program.cs",
+              "RelativeDocumentMoniker": "SonTapDek30\\Program.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\Ev2026Tap14\\SonTapDek30\\SonTapDek30\\Program.cs",
+              "RelativeToolTip": "SonTapDek30\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T21:22:43.47Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

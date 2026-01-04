@@ -1,0 +1,14 @@
+C:\Users\Lenovo\Desktop\Ev2026Tap14\ExtensionMethod\ExtensionMethod\bin\Debug\net10.0\ExtensionMethod.exe
+C:\Users\Lenovo\Desktop\Ev2026Tap14\ExtensionMethod\ExtensionMethod\bin\Debug\net10.0\ExtensionMethod.deps.json
+C:\Users\Lenovo\Desktop\Ev2026Tap14\ExtensionMethod\ExtensionMethod\bin\Debug\net10.0\ExtensionMethod.runtimeconfig.json
+C:\Users\Lenovo\Desktop\Ev2026Tap14\ExtensionMethod\ExtensionMethod\bin\Debug\net10.0\ExtensionMethod.dll
+C:\Users\Lenovo\Desktop\Ev2026Tap14\ExtensionMethod\ExtensionMethod\bin\Debug\net10.0\ExtensionMethod.pdb
+C:\Users\Lenovo\Desktop\Ev2026Tap14\ExtensionMethod\ExtensionMethod\obj\Debug\net10.0\ExtensionMethod.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\Ev2026Tap14\ExtensionMethod\ExtensionMethod\obj\Debug\net10.0\ExtensionMethod.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\Ev2026Tap14\ExtensionMethod\ExtensionMethod\obj\Debug\net10.0\ExtensionMethod.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\Ev2026Tap14\ExtensionMethod\ExtensionMethod\obj\Debug\net10.0\ExtensionMethod.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\Ev2026Tap14\ExtensionMethod\ExtensionMethod\obj\Debug\net10.0\ExtensionMethod.dll
+C:\Users\Lenovo\Desktop\Ev2026Tap14\ExtensionMethod\ExtensionMethod\obj\Debug\net10.0\refint\ExtensionMethod.dll
+C:\Users\Lenovo\Desktop\Ev2026Tap14\ExtensionMethod\ExtensionMethod\obj\Debug\net10.0\ExtensionMethod.pdb
+C:\Users\Lenovo\Desktop\Ev2026Tap14\ExtensionMethod\ExtensionMethod\obj\Debug\net10.0\ExtensionMethod.genruntimeconfig.cache
+C:\Users\Lenovo\Desktop\Ev2026Tap14\ExtensionMethod\ExtensionMethod\obj\Debug\net10.0\ref\ExtensionMethod.dll
